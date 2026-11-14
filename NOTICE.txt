@@ -1,0 +1,1 @@
+Contains code from CursorJ (MIT License, Copyright (c) 2026 vaughanb). Github repo : github.com/vaughanb/CursorJ
