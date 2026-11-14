@@ -1,0 +1,46 @@
+provider.name:
+    text: Cursor (CLI)
+mode.agent:
+    text: Agent - edit files and run commands
+mode.plan:
+    text: Plan - read only, propose a plan first
+mode.ask:
+    text: Ask - answer questions, no changes
+label.executable:
+    text: 'Executable:'
+placeholder.executable:
+    text: agent, found on the PATH
+label.mode:
+    text: 'Mode:'
+label.command.line:
+    text: 'Command line:'
+button.log.in:
+    text: Log In...
+button.log.out:
+    text: Log Out
+status.checking:
+    text: Checking the login of the Cursor command line...
+status.cannot.read:
+    text: 'Cannot read the login: {0}'
+status.not.signed.in:
+    text: Not signed in
+status.signed.in:
+    text: Signed in
+status.signed.in.as:
+    text: Signed in as {0}
+status.waiting.browser:
+    text: Waiting for the sign-in in the browser...
+status.sign.in.failed:
+    text: 'Sign-in did not finish: {0}'
+error.no.command.line:
+    text: The Cursor command line (agent) was not found - install it from cursor.com/cli
+error.not.signed.in:
+    text: The Cursor command line is not signed in - log in from the settings of the AI account
+option.max.mode:
+    text: MAX Mode
+option.max.mode.description:
+    text: The largest context and the most tool calls of a model, at MAX rates - the agent restarts to apply it
+option.max.mode.off:
+    text: 'Off'
+option.max.mode.on:
+    text: 'On'

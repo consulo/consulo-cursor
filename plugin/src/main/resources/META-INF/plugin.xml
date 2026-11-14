@@ -1,0 +1,12 @@
+<consulo-plugin url="https://github.com/consulo/consulo-cursor">
+    <id>consulo.cursor</id>
+    <name>Cursor</name>
+    <version>SNAPSHOT</version>
+    <vendor>consulo.io</vendor>
+    <description>Cursor as an AI provider, through the Cursor CLI agent over the Agent Client Protocol - chats in the AI Chat tool window, the models and efforts of Cursor, plans and questions answered in the IDE.</description>
+    <localize>consulo.cursor.CursorLocalize</localize>
+
+    <tags>
+        <tag>ai</tag>
+    </tags>
+</consulo-plugin>
